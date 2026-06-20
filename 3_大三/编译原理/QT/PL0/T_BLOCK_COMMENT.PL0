@@ -1,0 +1,10 @@
+PROGRAM TBCOM;
+VAR X;
+BEGIN
+  X := 7;
+  /*
+     X := 99;
+     WRITE(X);
+  */
+  WRITE(X)
+END.

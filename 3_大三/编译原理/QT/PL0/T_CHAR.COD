@@ -1,0 +1,24 @@
+=== COMPILE PL0 ===
+  0 PROGRAM TCHAR; 
+  0 CHAR C; 
+  1 BEGIN 
+  2   C := 'A'; 
+  4   WRITE(C); 
+  7   WRITE('Z') 
+  9 END. 
+  0 JMP 0 1
+  1 INI 0 4
+  2 LIT 0 65
+  3 STO 0 3
+  4 LOD 0 3
+  5 OPR 0 17
+  6 OPR 0 15
+  7 LIT 0 90
+  8 OPR 0 17
+  9 OPR 0 15
+ 10 OPR 0 0
+~~~ RUN PL0 ~~~
+A
+Z
+~~~ END PL0 ~~~
+

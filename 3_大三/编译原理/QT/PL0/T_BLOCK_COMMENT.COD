@@ -1,0 +1,23 @@
+=== COMPILE PL0 ===
+  0 PROGRAM TBCOM; 
+  0 VAR X; 
+  1 BEGIN 
+  2   X := 7; 
+  4   /* 
+  4      X := 99; 
+  4      WRITE(X); 
+  4   */ 
+  4   WRITE(X) 
+  6 END. 
+  0 JMP 0 1
+  1 INI 0 4
+  2 LIT 0 7
+  3 STO 0 3
+  4 LOD 0 3
+  5 OPR 0 14
+  6 OPR 0 15
+  7 OPR 0 0
+~~~ RUN PL0 ~~~
+7
+~~~ END PL0 ~~~
+

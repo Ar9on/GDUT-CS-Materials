@@ -1,0 +1,77 @@
+=== COMPILE PL0 ===
+  0 PROGRAM TINCDEC; 
+  0 VAR I,X,Y,Z; 
+  1 BEGIN 
+  2   I := 5; 
+  4   I++; 
+  8   WRITE(I); 
+ 11   I--; 
+ 15   WRITE(I); 
+ 18   X := ++I; 
+ 24   WRITE(X); 
+ 27   Y := I++; 
+ 35   WRITE(Y); 
+ 38   WRITE(I); 
+ 41   Z := --I; 
+ 47   WRITE(Z) 
+ 49 END. 
+  0 JMP 0 1
+  1 INI 0 7
+  2 LIT 0 5
+  3 STO 0 3
+  4 LOD 0 3
+  5 LIT 0 1
+  6 OPR 0 2
+  7 STO 0 3
+  8 LOD 0 3
+  9 OPR 0 14
+ 10 OPR 0 15
+ 11 LOD 0 3
+ 12 LIT 0 1
+ 13 OPR 0 3
+ 14 STO 0 3
+ 15 LOD 0 3
+ 16 OPR 0 14
+ 17 OPR 0 15
+ 18 LOD 0 3
+ 19 LIT 0 1
+ 20 OPR 0 2
+ 21 STO 0 3
+ 22 LOD 0 3
+ 23 STO 0 4
+ 24 LOD 0 4
+ 25 OPR 0 14
+ 26 OPR 0 15
+ 27 LOD 0 3
+ 28 LIT 0 1
+ 29 OPR 0 2
+ 30 STO 0 3
+ 31 LOD 0 3
+ 32 LIT 0 1
+ 33 OPR 0 3
+ 34 STO 0 5
+ 35 LOD 0 5
+ 36 OPR 0 14
+ 37 OPR 0 15
+ 38 LOD 0 3
+ 39 OPR 0 14
+ 40 OPR 0 15
+ 41 LOD 0 3
+ 42 LIT 0 1
+ 43 OPR 0 3
+ 44 STO 0 3
+ 45 LOD 0 3
+ 46 STO 0 6
+ 47 LOD 0 6
+ 48 OPR 0 14
+ 49 OPR 0 15
+ 50 OPR 0 0
+~~~ RUN PL0 ~~~
+6
+5
+6
+6
+7
+6
+~~~ END PL0 ~~~
+

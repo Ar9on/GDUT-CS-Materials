@@ -1,0 +1,36 @@
+=== COMPILE PL0 ===
+  0 PROGRAM TFUNC; 
+  0 VAR X; 
+  1 FUNCTION NEXT; 
+  1 BEGIN 
+  3   RETURN 42 
+  4 END; 
+  1 JMP 0 2
+  2 INI 0 3
+  3 LIT 0 42
+  4 STA 1 4
+  5 RET 0 0
+  6 OPR 0 0
+  7 BEGIN 
+  8   X := NEXT; 
+ 11   WRITE(X) 
+ 13 END. 
+  0 JMP 0 7
+  1 JMP 0 2
+  2 INI 0 3
+  3 LIT 0 42
+  4 STA 1 4
+  5 RET 0 0
+  6 OPR 0 0
+  7 INI 0 5
+  8 CAL 0 2
+  9 LOD 0 4
+ 10 STO 0 3
+ 11 LOD 0 3
+ 12 OPR 0 14
+ 13 OPR 0 15
+ 14 OPR 0 0
+~~~ RUN PL0 ~~~
+42
+~~~ END PL0 ~~~
+

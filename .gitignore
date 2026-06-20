@@ -7,3 +7,34 @@ release/
 *.dll
 *.pdb
 *.vshost.exe
+
+# IDE and build caches
+.vs/
+.idea/
+.qtc_clangd/
+*.suo
+*.user
+*.VC.db
+*.ipch
+*.vsidx
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS and Office temporary files
+.DS_Store
+__MACOSX/
+._*
+~$*
+
+# Large local datasets and generated model data
+datasets/
+datasets_coco/
+datasets_coco.zip
+*cifar-10*/
+cifar-10-python.tar.gz
+*.h5
+*.pt
+*.pth
+*.npz
