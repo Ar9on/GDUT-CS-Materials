@@ -22,6 +22,15 @@ release/
 __pycache__/
 *.py[cod]
 
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
 # OS and Office temporary files
 .DS_Store
 __MACOSX/
