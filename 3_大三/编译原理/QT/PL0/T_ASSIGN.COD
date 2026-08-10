@@ -1,0 +1,34 @@
+=== COMPILE PL0 ===
+  0 PROGRAM TASSIGN; 
+  0 VAR X; 
+  1 BEGIN 
+  2   X := 12; 
+  4   X *= 3; 
+  8   WRITE(X); 
+ 11   X /= 4; 
+ 15   WRITE(X) 
+ 17 END. 
+  0 JMP 0 1
+  1 INI 0 4
+  2 LIT 0 12
+  3 STO 0 3
+  4 LOD 0 3
+  5 LIT 0 3
+  6 OPR 0 4
+  7 STO 0 3
+  8 LOD 0 3
+  9 OPR 0 14
+ 10 OPR 0 15
+ 11 LOD 0 3
+ 12 LIT 0 4
+ 13 OPR 0 5
+ 14 STO 0 3
+ 15 LOD 0 3
+ 16 OPR 0 14
+ 17 OPR 0 15
+ 18 OPR 0 0
+~~~ RUN PL0 ~~~
+36
+9
+~~~ END PL0 ~~~
+

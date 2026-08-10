@@ -1,0 +1,7 @@
+PROGRAM TLCOM;
+VAR X;
+BEGIN
+  X := 10; //  SHOULD BE IGNORED
+  // X := 99;
+  WRITE(X)
+END.

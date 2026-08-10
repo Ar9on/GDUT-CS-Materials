@@ -1,0 +1,49 @@
+bin/
+obj/
+debug/
+release/
+
+*.exe
+*.dll
+*.pdb
+*.vshost.exe
+
+# IDE and build caches
+.vs/
+.idea/
+.qtc_clangd/
+*.suo
+*.user
+*.VC.db
+*.ipch
+*.vsidx
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# OS and Office temporary files
+.DS_Store
+__MACOSX/
+._*
+~$*
+
+# Large local datasets and generated model data
+datasets/
+datasets_coco/
+datasets_coco.zip
+*cifar-10*/
+cifar-10-python.tar.gz
+*.h5
+*.pt
+*.pth
+*.npz

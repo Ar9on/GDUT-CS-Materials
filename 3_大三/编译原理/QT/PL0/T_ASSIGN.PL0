@@ -1,0 +1,9 @@
+PROGRAM TASSIGN;
+VAR X;
+BEGIN
+  X := 12;
+  X *= 3;
+  WRITE(X);
+  X /= 4;
+  WRITE(X)
+END.

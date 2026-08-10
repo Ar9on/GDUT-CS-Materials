@@ -1,0 +1,7 @@
+PROGRAM TCHAR;
+CHAR C;
+BEGIN
+  C := 'A';
+  WRITE(C);
+  WRITE('Z')
+END.

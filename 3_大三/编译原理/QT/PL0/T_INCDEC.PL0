@@ -1,0 +1,16 @@
+PROGRAM TINCDEC;
+VAR I,X,Y,Z;
+BEGIN
+  I := 5;
+  I++;
+  WRITE(I);
+  I--;
+  WRITE(I);
+  X := ++I;
+  WRITE(X);
+  Y := I++;
+  WRITE(Y);
+  WRITE(I);
+  Z := --I;
+  WRITE(Z)
+END.

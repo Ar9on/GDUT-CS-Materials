@@ -1,0 +1,8 @@
+PROGRAM TFOR;
+VAR I,S;
+BEGIN
+  S := 0;
+  FOR I := 1 STEP 1 UNTIL 4 DO
+    S := S + I;
+  WRITE(S)
+END.
